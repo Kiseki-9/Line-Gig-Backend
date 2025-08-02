@@ -1,0 +1,31 @@
+{
+  "employers": {
+    "id": 1,
+    "name": "typicode",
+    "contact" : "095452342",
+    "offersId": [1]
+  },
+  "freelancer":{
+    "id":1,
+    "name": "typicode",
+    "service" : [1],
+    "contact" : "097876956",
+    "skill" : "Web application development"
+  },
+  "services":
+  {
+    "id": 1,
+    "freelance_id":1,
+    "name" : "Web application development (small)",
+    "fees" : 5000,
+    "description":""
+  },
+  "offers" : 
+  {
+    "id":1,
+    "employer_id":1,
+    "name":"Help wanted with app devlopment",
+    "offer_price" : 3000,
+    "description" : "I need help developing a small web app, using flutter"
+  }
+}
